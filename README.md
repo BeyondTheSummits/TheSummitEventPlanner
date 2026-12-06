@@ -70,6 +70,8 @@ Multiple event management
 Database integration
 Export functionality
 Data visualisation and charts
+
+Versions: v1.0 (available), v2.0 (available), v3.0 (available)
 Author
 Beyond The Summits, MB
 
